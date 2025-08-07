@@ -1,9 +1,19 @@
-public class Bicycle {
+public class Bicycle implements MaintenanceInterface {
 
-    public String modelName;
-    public int wheelsCount;
+    private String modelName;
+    private int wheelsCount;
 
-    public void updateTyre() {
+    public Bicycle(String modelName, int wheelsCount) {
+        this.modelName = modelName;
+        this.wheelsCount = wheelsCount;
+    }
+
+    private void updateTyre() {
         System.out.println("Меняем покрышку");
+    }
+
+    public void check()
+    {
+        updateTyre();
     }
 }
